@@ -1,0 +1,21 @@
+{
+  "$id": "https://jijai.store/interchange/product",
+  "title": "Jijai interchange product",
+  "type": "object",
+  "required": ["id", "name", "effectivePrice", "category"],
+  "properties": {
+    "id": { "type": "string" },
+    "sku": { "type": "string" },
+    "name": { "type": "string" },
+    "category": { "enum": ["dupatta", "stole", "photo", "saree", "blouse", "other"] },
+    "localPrice": { "type": "string" },
+    "supplierPrice": { "type": "string" },
+    "effectivePrice": { "type": "string", "description": "Lowest of local vs supplier; empty if missing" },
+    "priceSource": { "enum": ["local", "supplier", "lowest", "same", "missing"] },
+    "setSize": { "type": "integer", "minimum": 1 },
+    "image": { "type": "string", "description": "Relative media path or absolute Wi-Fi URL" },
+    "wifiUrl": { "type": "string" },
+    "supplierUrl": { "type": "string" },
+    "source": { "enum": ["orderPreparer", "labels", "manual"] }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "shop": "Jijai Ladies'",
+  "shopMr": "जिजाई लेडीज'",
+  "tagline": "Dupatta, stoles & photo sets — lowest of local vs supplier",
+  "gst": 0.05,
+  "lan": ["http://192.168.0.100:5000"],
+  "orderHost": "https://order.jijai.store",
+  "whatsapp": "",
+  "googleClientId": "",
+  "adminEmails": [],
+  "githubRepo": "sampada-organization/jijai-store"
+}

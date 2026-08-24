@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="theme-color" content="#9f1239"/>
+<title>Jijai Ladies'</title>
+<link rel="stylesheet" href="app.css"/>
+</head>
+<body>
+<header>
+  <h1>जिजाई लेडीज' <small id="shopMr">Jijai Ladies'</small></h1>
+  <p id="tag" class="hint" style="color:#ffe4e6;margin:6px 0 0"></p>
+  <nav>
+    <a href="index.html">Shop</a>
+    <a href="supplier.html">Supplier</a>
+    <a href="admin.html">Admin</a>
+    <span class="badge" id="source">…</span>
+    <span class="badge" id="count"></span>
+  </nav>
+</header>
+<main>
+  <div class="row">
+    <button class="btn ink" data-cat="all" type="button">All</button>
+    <button class="btn ink" data-cat="dupatta" type="button">Dupatta</button>
+    <button class="btn ink" data-cat="stole" type="button">Stoles</button>
+    <button class="btn ink" data-cat="photo" type="button">Photo sets</button>
+    <input class="search" id="q" type="search" placeholder="Search Purvi, Maria, 105…"/>
+  </div>
+  <div class="grid" id="grid">Loading catalogue…</div>
+</main>
+<button class="fab" id="fab" type="button">Cart · 0</button>
+<script src="boot.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
